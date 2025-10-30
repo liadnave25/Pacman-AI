@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F65BD675-9CE9-44E1-8379-68FFA0C6D8A8}|Graphics\\Graphics.vcxproj|C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\Ghost.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F65BD675-9CE9-44E1-8379-68FFA0C6D8A8}|Graphics\\Graphics.vcxproj|solutionrelative:Graphics\\Ghost.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F65BD675-9CE9-44E1-8379-68FFA0C6D8A8}|Graphics\\Graphics.vcxproj|C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\Ghost.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F65BD675-9CE9-44E1-8379-68FFA0C6D8A8}|Graphics\\Graphics.vcxproj|solutionrelative:Graphics\\Ghost.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F65BD675-9CE9-44E1-8379-68FFA0C6D8A8}|Graphics\\Graphics.vcxproj|C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F65BD675-9CE9-44E1-8379-68FFA0C6D8A8}|Graphics\\Graphics.vcxproj|solutionrelative:Graphics\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\main.cpp",
+              "RelativeDocumentMoniker": "Graphics\\main.cpp",
+              "ToolTip": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\main.cpp",
+              "RelativeToolTip": "Graphics\\main.cpp",
+              "ViewState": "AgIAAMUAAAAAAAAAAADwv9UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T09:29:39.618Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ghost.cpp",
+              "DocumentMoniker": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\Ghost.cpp",
+              "RelativeDocumentMoniker": "Graphics\\Ghost.cpp",
+              "ToolTip": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\Ghost.cpp",
+              "RelativeToolTip": "Graphics\\Ghost.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-29T09:47:32.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ghost.h",
+              "DocumentMoniker": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\Ghost.h",
+              "RelativeDocumentMoniker": "Graphics\\Ghost.h",
+              "ToolTip": "C:\\Users\\liadn\\Downloads\\PACAMAN_NIR_AND_LIAD_AI\\PACAMAN_NIR_AND_LIAD_AI\\PAcman\\Graphics\\Graphics\\Ghost.h",
+              "RelativeToolTip": "Graphics\\Ghost.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-29T09:47:23.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
